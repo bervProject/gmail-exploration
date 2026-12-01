@@ -402,10 +402,10 @@
   resolved "https://registry.yarnpkg.com/@epic-web/invariant/-/invariant-1.0.0.tgz#1073e5dee6dd540410784990eb73e4acd25c9813"
   integrity sha512-lrTPqgvfFQtR/eY/qkIzp98OGdNJu0m5ji3q/nJI8v3SXkRKEnWiOxMmbvcSoAIzv/cGiuvRy57k4suKQSAdwA==
 
-"@googleapis/gmail@^22.0.2":
-  version "22.0.2"
-  resolved "https://registry.yarnpkg.com/@googleapis/gmail/-/gmail-22.0.2.tgz#c0656e98bfa561adaa41c8c53e1df560297e7817"
-  integrity sha512-/Yg6UwLZaI74jY4Q8RhAFlEw4q+71c47oKlqr3ArGTG4HERa0S5NgzmTjECcV720tATnz9bpIvAnJ91VVnNHVA==
+"@googleapis/gmail@^22.1.0":
+  version "22.1.0"
+  resolved "https://registry.yarnpkg.com/@googleapis/gmail/-/gmail-22.1.0.tgz#0fa8c2e431f7bec61a7f1945be36d9a089b67616"
+  integrity sha512-UAvJaEFxWTHaGPZCAnsObwJ717ZgjJRKUpzqQPtxkL1gPV4SyoWgXJp3EjD0oyEYaAJDS+KdvHt/rRiFYHz4bw==
   dependencies:
     googleapis-common "^9.0.0"
 
